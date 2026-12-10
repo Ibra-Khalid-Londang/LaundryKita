@@ -6,9 +6,7 @@ Proyek ini berawal dari tugas semester 3. Versi ini memperbarui antarmuka pelang
 
 ![Halaman pelanggan LaundryKita](docs/portfolio/01-beranda.png)
 
-[Studi kasus, deskripsi siap pakai, dan galeri portofolio](docs/portfolio/PORTOFOLIO.md)
 
-[Unduh paket portofolio berisi naskah dan sembilan gambar](docs/Paket-Portofolio-LaundryKita.zip)
 
 ## Alur aplikasi
 
