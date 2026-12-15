@@ -4,6 +4,16 @@ Aplikasi web untuk layanan laundry antar jemput di sekitar Kampus Politeknik Neg
 
 Proyek ini berawal dari tugas semester 3. Versi ini memperbarui antarmuka pelanggan dan petugas, menaikkan backend dari Laravel 12 ke Laravel 13, serta memperbaiki pencatatan tarif, alamat jemput, dan tanggal pelunasan.
 
+[**Coba LaundryKita langsung**](https://laundrykita-ibra-demo.vercel.app/) · [Dashboard petugas](https://laundrykita-ibra-demo.vercel.app/dashboard)
+
+## Coba tanpa instalasi
+
+1. Pilih **Pesan penjemputan**, lalu pilih layanan dan area untuk melihat ongkos jemput.
+2. Isi data fiktif, misalnya Bima, 080000002111 dan Jalan Contoh 12. Kirim permintaan dan catat nomor pesanan.
+3. Buka [daftar penjemputan](https://laundrykita-ibra-demo.vercel.app/pickups) di browser yang sama. Cari pesanan tadi dan coba catat hasil timbang.
+
+Demo memberi akses petugas tanpa login. Data contoh bersifat sementara dan dapat kembali ke kondisi awal saat server berganti. Jangan masukkan data pribadi atau melakukan transfer. Unggahan bukti bayar dinonaktifkan dan pesanan tidak diteruskan ke kurir.
+
 ![Halaman pelanggan LaundryKita](docs/portfolio/01-beranda.png)
 
 
